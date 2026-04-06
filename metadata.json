@@ -1,0 +1,5 @@
+{
+  "name": "Hammaslääkäri Kristiina Rämö",
+  "description": "Professional dental services in Helsinki. Located at Kaikukatu 2, 00530 Helsinki.",
+  "requestFramePermissions": ["geolocation"]
+}
